@@ -2,6 +2,10 @@
 
 A simple and interactive time utility website built using HTML, CSS, and JavaScript.
 
+## Live Demo
+
+[View Live Website](https://samriddhiraj84.github.io/Digital-Clock/)
+
 ## Features
 
 - 🕐 Digital Clock
